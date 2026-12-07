@@ -1,0 +1,5 @@
+plan,peak,20000
+local_start_minute,local_end_minute,micro_per_kwh
+0,300,100000
+300,360,400000
+360,1440,100000
